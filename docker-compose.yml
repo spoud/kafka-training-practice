@@ -68,7 +68,7 @@ services:
 
   control-center:
     profiles: ["confluent", "full"]
-    image: confluentinc/cp-enterprise-control-center-next-gen:2.7.0
+    image: confluentinc/cp-enterprise-control-center-next-gen:2.7.1
     hostname: control-center
     container_name: control-center
     depends_on:
